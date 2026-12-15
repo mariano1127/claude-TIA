@@ -1,0 +1,23 @@
+{
+  "nombre": "Cinta_General",
+  "ancho": 800,
+  "alto": 480,
+  "fondo": "#E4E6E9",
+  "objetos": [
+    { "tipo": "rect",  "x": 0,   "y": 0,   "w": 800, "h": 48,  "color": "#D3D8DF", "borde": "#A7AFBA" },
+    { "tipo": "texto", "x": 16,  "y": 10,  "w": 400, "h": 28,  "texto": "Cinta transportadora - General", "tam": 18 },
+
+    { "tipo": "rect",  "x": 16,  "y": 64,  "w": 368, "h": 140, "color": "#F3F4F6", "borde": "#A7AFBA" },
+    { "tipo": "texto", "x": 28,  "y": 74,  "w": 200, "h": 24,  "texto": "Valores de prueba", "tam": 14 },
+    { "tipo": "texto", "x": 28,  "y": 112, "w": 140, "h": 28,  "texto": "Real", "tam": 13, "estilo": "Bold", "color": "#5B6573" },
+    { "tipo": "es",    "x": 180, "y": 110, "w": 180, "h": 32,  "tag": "Prueba_Real", "modo": "Output", "formato": "s999999999.999", "largo": 13 },
+    { "tipo": "texto", "x": 28,  "y": 156, "w": 140, "h": 28,  "texto": "DInt", "tam": 13, "estilo": "Bold", "color": "#5B6573" },
+    { "tipo": "es",    "x": 180, "y": 154, "w": 180, "h": 32,  "tag": "Prueba_DInt", "modo": "Output", "formato": "s999999999", "largo": 10 },
+
+    { "tipo": "rect",  "x": 0,   "y": 420, "w": 800, "h": 60,  "color": "#D3D8DF", "borde": "#A7AFBA" },
+    { "tipo": "boton", "x": 16,  "y": 428, "w": 140, "h": 44,  "texto": "Marcha",
+      "presionar": { "setbit": "HMI_Marcha" } },
+    { "tipo": "boton", "x": 644, "y": 428, "w": 140, "h": 44,  "texto": "Inicio",
+      "pulsar": { "pantalla": "Cinta" } }
+  ]
+}

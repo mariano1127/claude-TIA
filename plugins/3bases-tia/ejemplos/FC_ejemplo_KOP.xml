@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V21" />
+  <SW.Blocks.FC ID="0">
+    <AttributeList>
+      <Interface>
+        <Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
+          <Section Name="Input" />
+          <Section Name="Output" />
+          <Section Name="InOut" />
+          <Section Name="Temp" />
+          <Section Name="Constant" />
+          <Section Name="Return">
+            <Member Name="Ret_Val" Datatype="Void" />
+          </Section>
+        </Sections>
+      </Interface>
+      <MemoryLayout>Optimized</MemoryLayout>
+      <Name>FC_Cinta</Name>
+      <Namespace />
+      <Number>1</Number>
+      <ProgrammingLanguage>LAD</ProgrammingLanguage>
+      <SetENOAutomatically>false</SetENOAutomatically>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <SW.Blocks.CompileUnit ID="5" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource>
+            <FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+              <Parts>
+                <Access Scope="GlobalVariable" UId="21"><Symbol><Component Name="HMI_Marcha" /></Symbol></Access>
+                <Access Scope="GlobalVariable" UId="22"><Symbol><Component Name="Sistema_Habilitado" /></Symbol></Access>
+                <Part Name="Contact" UId="23" />
+                <Part Name="SCoil" UId="24" />
+              </Parts>
+              <Wires>
+                <Wire UId="25"><Powerrail /><NameCon UId="23" Name="in" /></Wire>
+                <Wire UId="26"><IdentCon UId="21" /><NameCon UId="23" Name="operand" /></Wire>
+                <Wire UId="27"><NameCon UId="23" Name="out" /><NameCon UId="24" Name="in" /></Wire>
+                <Wire UId="28"><IdentCon UId="22" /><NameCon UId="24" Name="operand" /></Wire>
+              </Wires>
+            </FlgNet>
+          </NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="6" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="7" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>El boton Marcha de la HMI habilita el sistema.</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+          <MultilingualText ID="8" CompositionName="Title"><ObjectList><MultilingualTextItem ID="9" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>Habilitar sistema (Marcha)</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="19" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource>
+            <FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+              <Parts>
+                <Access Scope="GlobalVariable" UId="21"><Symbol><Component Name="HMI_Parada" /></Symbol></Access>
+                <Access Scope="GlobalVariable" UId="22"><Symbol><Component Name="Sistema_Habilitado" /></Symbol></Access>
+                <Part Name="Contact" UId="23" />
+                <Part Name="RCoil" UId="24" />
+              </Parts>
+              <Wires>
+                <Wire UId="25"><Powerrail /><NameCon UId="23" Name="in" /></Wire>
+                <Wire UId="26"><IdentCon UId="21" /><NameCon UId="23" Name="operand" /></Wire>
+                <Wire UId="27"><NameCon UId="23" Name="out" /><NameCon UId="24" Name="in" /></Wire>
+                <Wire UId="28"><IdentCon UId="22" /><NameCon UId="24" Name="operand" /></Wire>
+              </Wires>
+            </FlgNet>
+          </NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="1A" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="1B" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>El boton Parada deshabilita el sistema. Va despues del Set, asi que tiene prioridad.</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+          <MultilingualText ID="1C" CompositionName="Title"><ObjectList><MultilingualTextItem ID="1D" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>Deshabilitar sistema (Parada)</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="A" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource>
+            <FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+              <Parts>
+                <Access Scope="GlobalVariable" UId="21"><Symbol><Component Name="Sistema_Habilitado" /></Symbol></Access>
+                <Access Scope="GlobalVariable" UId="22"><Symbol><Component Name="Sensor_Nivel" /></Symbol></Access>
+                <Access Scope="GlobalVariable" UId="23"><Symbol><Component Name="Motor_Marcha" /></Symbol></Access>
+                <Part Name="Contact" UId="24" />
+                <Part Name="Contact" UId="25" />
+                <Part Name="Coil" UId="26" />
+              </Parts>
+              <Wires>
+                <Wire UId="27"><Powerrail /><NameCon UId="24" Name="in" /></Wire>
+                <Wire UId="28"><IdentCon UId="21" /><NameCon UId="24" Name="operand" /></Wire>
+                <Wire UId="29"><NameCon UId="24" Name="out" /><NameCon UId="25" Name="in" /></Wire>
+                <Wire UId="30"><IdentCon UId="22" /><NameCon UId="25" Name="operand" /></Wire>
+                <Wire UId="31"><NameCon UId="25" Name="out" /><NameCon UId="26" Name="in" /></Wire>
+                <Wire UId="32"><IdentCon UId="23" /><NameCon UId="26" Name="operand" /></Wire>
+              </Wires>
+            </FlgNet>
+          </NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="B" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="C" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>El motor marcha solo con el sistema habilitado Y el sensor detectando material.</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+          <MultilingualText ID="D" CompositionName="Title"><ObjectList><MultilingualTextItem ID="E" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>Estado del motor</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="F" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource>
+            <FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+              <Parts>
+                <Access Scope="GlobalVariable" UId="21"><Symbol><Component Name="Motor_Marcha" /></Symbol></Access>
+                <Access Scope="GlobalConstant" UId="22"><Constant Name="VEL_50_PCT" /></Access>
+                <Access Scope="GlobalVariable" UId="23"><Symbol><Component Name="AO_Variador" /></Symbol></Access>
+                <Part Name="Contact" UId="24" />
+                <Part Name="Move" UId="25" DisabledENO="true"><TemplateValue Name="Card" Type="Cardinality">1</TemplateValue></Part>
+              </Parts>
+              <Wires>
+                <Wire UId="26"><Powerrail /><NameCon UId="24" Name="in" /></Wire>
+                <Wire UId="27"><IdentCon UId="21" /><NameCon UId="24" Name="operand" /></Wire>
+                <Wire UId="28"><NameCon UId="24" Name="out" /><NameCon UId="25" Name="en" /></Wire>
+                <Wire UId="29"><IdentCon UId="22" /><NameCon UId="25" Name="in" /></Wire>
+                <Wire UId="30"><NameCon UId="25" Name="out1" /><IdentCon UId="23" /></Wire>
+              </Wires>
+            </FlgNet>
+          </NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="10" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="11" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>Motor en marcha: 13824 = 5 V = 50 % de velocidad.</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+          <MultilingualText ID="12" CompositionName="Title"><ObjectList><MultilingualTextItem ID="13" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>Velocidad 50 % (5 V)</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="14" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource>
+            <FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+              <Parts>
+                <Access Scope="GlobalVariable" UId="21"><Symbol><Component Name="Motor_Marcha" /></Symbol></Access>
+                <Access Scope="GlobalConstant" UId="22"><Constant Name="VEL_CERO" /></Access>
+                <Access Scope="GlobalVariable" UId="23"><Symbol><Component Name="AO_Variador" /></Symbol></Access>
+                <Part Name="Contact" UId="24"><Negated Name="operand" /></Part>
+                <Part Name="Move" UId="25" DisabledENO="true"><TemplateValue Name="Card" Type="Cardinality">1</TemplateValue></Part>
+              </Parts>
+              <Wires>
+                <Wire UId="26"><Powerrail /><NameCon UId="24" Name="in" /></Wire>
+                <Wire UId="27"><IdentCon UId="21" /><NameCon UId="24" Name="operand" /></Wire>
+                <Wire UId="28"><NameCon UId="24" Name="out" /><NameCon UId="25" Name="en" /></Wire>
+                <Wire UId="29"><IdentCon UId="22" /><NameCon UId="25" Name="in" /></Wire>
+                <Wire UId="30"><NameCon UId="25" Name="out1" /><IdentCon UId="23" /></Wire>
+              </Wires>
+            </FlgNet>
+          </NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="15" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="16" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>Motor parado (Parada o falta de material): salida en 0 V.</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+          <MultilingualText ID="17" CompositionName="Title"><ObjectList><MultilingualTextItem ID="18" CompositionName="Items"><AttributeList><Culture>en-US</Culture><Text>Velocidad 0 (0 V)</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <MultilingualText ID="3" CompositionName="Title">
+        <ObjectList>
+          <MultilingualTextItem ID="4" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+    </ObjectList>
+  </SW.Blocks.FC>
+</Document>

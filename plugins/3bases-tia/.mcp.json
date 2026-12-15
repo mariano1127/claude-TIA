@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tia-portal": {
+      "command": "tia-mcp",
+      "args": ["--access-mode", "read-write"]
+    }
+  }
+}

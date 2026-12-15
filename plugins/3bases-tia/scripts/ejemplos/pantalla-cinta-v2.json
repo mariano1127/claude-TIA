@@ -1,0 +1,30 @@
+{
+  "nombre": "Cinta_V2",
+  "ancho": 800,
+  "alto": 480,
+  "fondo": "#E4E6E9",
+  "objetos": [
+    { "tipo": "rect",  "x": 0,   "y": 0,   "w": 800, "h": 48,  "color": "#D3D8DF", "borde": "#D3D8DF" },
+    { "tipo": "texto", "x": 16,  "y": 8,   "w": 420, "h": 32,  "texto": "CINTA TRANSPORTADORA", "tam": 20 },
+
+    { "tipo": "rect",  "x": 16,  "y": 64,  "w": 440, "h": 352, "color": "#F3F4F6", "borde": "#A7AFBA" },
+    { "tipo": "texto", "x": 32,  "y": 72,  "w": 400, "h": 28,  "texto": "ESTADO DEL PROCESO", "tam": 13, "color": "#5B6573" },
+    { "tipo": "texto", "x": 32,  "y": 120, "w": 200, "h": 32,  "texto": "Valor Real", "tam": 14, "color": "#5B6573" },
+    { "tipo": "es",    "x": 240, "y": 120, "w": 200, "h": 32,  "tag": "Prueba_Real", "modo": "Output", "formato": "s9999999.99", "largo": 11, "tam": 16 },
+    { "tipo": "texto", "x": 32,  "y": 180, "w": 200, "h": 32,  "texto": "Valor DInt", "tam": 14, "color": "#5B6573" },
+    { "tipo": "es",    "x": 240, "y": 180, "w": 200, "h": 32,  "tag": "Prueba_DInt", "modo": "Output", "formato": "s999999999", "largo": 10, "tam": 16 },
+
+    { "tipo": "rect",  "x": 472, "y": 64,  "w": 312, "h": 352, "color": "#F3F4F6", "borde": "#A7AFBA" },
+    { "tipo": "texto", "x": 488, "y": 72,  "w": 280, "h": 28,  "texto": "COMANDOS", "tam": 13, "color": "#5B6573" },
+    { "tipo": "boton", "x": 504, "y": 120, "w": 248, "h": 100, "texto": "MARCHA", "tam": 20,
+      "color": "#D9DDE3", "borde": "#2E7D32", "grosor": 3, "colorTexto": "#2E7D32",
+      "presionar": { "setbit": "HMI_Marcha" } },
+    { "tipo": "boton", "x": 504, "y": 248, "w": 248, "h": 100, "texto": "PARADA", "tam": 20,
+      "color": "#D9DDE3", "borde": "#D32F2F", "grosor": 3, "colorTexto": "#D32F2F",
+      "presionar": { "setbit": "HMI_Parada" } },
+
+    { "tipo": "rect",  "x": 0,   "y": 432, "w": 800, "h": 48,  "color": "#D3D8DF", "borde": "#D3D8DF" },
+    { "tipo": "texto", "x": 16,  "y": 440, "w": 500, "h": 32,  "texto": "N2 · Cinta de alimentación desde tolva", "tam": 12, "estilo": "Regular", "color": "#5B6573" },
+    { "tipo": "boton", "x": 644, "y": 436, "w": 140, "h": 40,  "texto": "Inicio", "pulsar": { "pantalla": "Cinta" } }
+  ]
+}

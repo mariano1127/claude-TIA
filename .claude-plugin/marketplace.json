@@ -1,0 +1,12 @@
+{
+  "name": "3bases",
+  "owner": { "name": "3Bases" },
+  "description": "Plugins internos de 3Bases para Claude.",
+  "plugins": [
+    {
+      "name": "3bases-tia",
+      "source": "./plugins/3bases-tia",
+      "description": "Estándar 3Bases para programar en TIA Portal V21 con Claude: reglas, lógica PLC, HMI, scripts Openness y MCP tia-portal."
+    }
+  ]
+}
