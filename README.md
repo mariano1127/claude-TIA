@@ -37,7 +37,6 @@ Seguir el instructivo "Claude + MCP TIA Portal V21 (3Bases)".
 
 | Versión | Fecha | Autor | Cambio |
 |---|---|---|---|
-| 0.1.3 | 2026-12-14 | Claude / responsable IA | Scripts HMI Classic: `tia-hmi-conexion.ps1` (conexión panel–PLC) y `tia-hmi-classic-tags.ps1` (tags por XML, dirección absoluta), y `tia-hw-atributos.ps1`. |
 | 0.1.2 | 2026-12-14 | Claude / responsable IA | Regla 2.8: verificar todo antes de afirmarlo; lo no verificado se dice. |
 | 0.1.1 | 2026-12-14 | Claude / responsable IA | El estándar agrega la verificación al iniciar sesión: vincular el proyecto y comprobar las herramientas. |
 | 0.1.0 | 2026-12-11 | Claude / responsable IA | Primera versión: estándar, 3 skills, MCP y scripts. |

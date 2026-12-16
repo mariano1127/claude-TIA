@@ -215,21 +215,15 @@ Ejemplo Branagro: `SECTOR-ELEMENTO-SEÑAL`, por ejemplo `INT-BC1-K`, `TQS-EV3-Y`
   - Tags y alarmas de HMI Unified.
   - Red básica.
 - El MCP no crea pantallas ni conexiones HMI.
-- Conexión HMI panel–PLC: se crea por Openness con `${CLAUDE_PLUGIN_ROOT}/scripts/tia-hmi-conexion.ps1` (verificado el 2026-12-14 con un TP700 Comfort). Va en el módulo de runtime del panel (`HMI_RT_n`); desde la raíz del equipo, TIA la rechaza.
-- Tags HMI Classic (verificado el 2026-12-14, TP700 Comfort + S7-1500):
-  - Openness no los crea con `Create`; se importan por XML (`TagTables.Import`).
-  - Los tags internos y los que solo llevan conexión se importan bien.
-  - El enlace simbólico al tag del PLC no se exporta ni se importa: el link `ControllerTag` del manual da error, y un tag sin ese link queda con la Variable PLC vacía. Hasta encontrar otra vía, el enlace se hace a mano (arrastrar los tags del PLC a la tabla del HMI).
-  - Alternativa: `${CLAUDE_PLUGIN_ROOT}/scripts/tia-hmi-classic-tags.ps1` crea los tags con dirección absoluta (Bool, Int, DInt y Real verificados: compilan; Real va sin `Coding`, si no TIA rechaza el import y se cierra). Sirve para I/Q/M y DB estándar; no para DB optimizados.
 - `patch_block_logic` sobre OB1 colgó TIA: importar bloques por SimaticML (`${CLAUDE_PLUGIN_ROOT}/scripts/tia-import-block.ps1`).
 - En KOP, las ramas OR por XML fallaron: usar S/R o segmentos separados.
-- Pantallas HMI Classic (verificado el 2026-12-14, TP700 Comfort: importa y compila sin errores): `${CLAUDE_PLUGIN_ROOT}/scripts/tia-hmi-classic-pantalla.ps1` genera la pantalla desde un JSON (rectángulo, texto, campo E/S, botón con SetBit/ActivateScreen, piloto que cambia de color según un tag, texto de estado con su lista de textos de bit) con la paleta del estándar. Ejemplo en `scripts/ejemplos/`. La pantalla de inicio no se puede fijar por Openness: a mano. ResetBit al soltar: sin verificar.
 - Openness Unified crea pantallas, objetos, eventos (JS) y dinamizaciones.
   - Textos con formato `<body><p>…</p></body>`.
   - Pantalla de inicio: `RuntimeSettings.SetAttribute('StartScreen','<nombre>')`.
 - A mano en TIA (Openness no lo permite):
+  - Conexión HMI integrada.
   - Módulos de potencia G120.
-  - Rango de canales analógicos: verificado el 2026-12-14 que Openness expone `OperatingType` y `OperatingRange` como escribibles (script `${CLAUDE_PLUGIN_ROOT}/scripts/tia-hw-atributos.ps1`). Falta probar la escritura y la tabla de códigos; hasta entonces, a mano.
+  - Rango de canales analógicos.
   - Contraseñas.
 - Guardar requiere confirmar en el diálogo; si vence el tiempo, guardar con Ctrl+S.
 
